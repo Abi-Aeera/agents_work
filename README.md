@@ -24,10 +24,10 @@ Requires Python 3.9+.
 
 ```bash
 # 1. clone the repository
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/Abi-Aeera/agents_work/edit/main/README.md
 
-# 2. (recommended) create a virtual environment
+
+# 2.  create a virtual environment
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 
@@ -49,11 +49,7 @@ conda activate connect4
 jupyter notebook connect4_alphabeta.ipynb
 ```
 
-### GitHub Codespaces / VS Code
 
-Run `pip install -r requirements.txt`, open the notebook and select the Python kernel.
-The click-to-play boards need the `ipympl` widget backend (`%matplotlib widget`, already in the first cell);
-if the boards do not respond in your editor, use classic Jupyter Notebook / JupyterLab instead.
 
 ## How to play (Step 6 in the notebook)
 
